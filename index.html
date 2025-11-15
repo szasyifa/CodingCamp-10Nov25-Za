@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List </title>
+    <!-- link to external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+      <div class="container mx-auto max-w-xl">
+
+
+    <!-- Header Section -->
+    <header class="p-6 bg-gray-100">
+        <h1 class="text-3xl font-bold"> To-Do List  </h1>
+    </header>
+
+    <!--  Header Section -->
+    <main class="max-w-xl mx-auto bg-white p-5 rounded shadow">
+
+        <section class="form-section mb-4">
+            <form class="flex gap-3">
+
+                <!-- Todo Input -->
+                 <input type="text" class="border rounded p-2 w-full" id="todo-input"
+                 placeholder="Enter a new To-Do">
+
+                 <!-- Date input -->
+                  <input type="date" class="border rounded p-2" id="todo-date" 
+                  placeholder="Enter due date">
+
+            </form>
+
+            <!-- add Button -->
+             <button type="button" 
+             onclick="addTodo()" 
+             class="mt-3 w-full px-4 py-2 
+            bg-blue-500 text-white rounded 
+             hover:blue-600">add Todo
+            </button>
+
+        </section>
+        <section class="flex justify-between mb-4">
+            <!-- Clear All Button -->
+             <button type="button"
+              onclick="clearTodo()" 
+              class="px-4 py-2 bg-red-500 
+              text-white rounded"> Delete
+
+             </button>
+             
+             <!-- Filter Options -->
+              <button type="button"
+               onclick="filterTodo()"
+               class="px-4 py-2 bg-blue-500 
+               text-white rounded"> Filter 
+
+            </button>
+
+        </section>
+        <!-- Todo List Section -->
+
+        <section class="pt-2">
+            <header>
+                <h2 class="text-xl font-semibold mb-2"> List of Todo</h2>
+            </header>
+
+            <!-- Todo items will be dynamically added here -->
+             <ul id="todo-list" class="space-y-2">
+                <li class="text-gray-500">No todo available</li>
+             </ul>
+            
+
+        </section>
+
+    </main>
+    </div>
+   <!-- Footer Section --> 
+    <footer> 
+
+    </footer>
+    <script src="js/script.js"></script>
+     
+</body>
+</html>
